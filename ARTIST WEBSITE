@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Your Artist Name</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0d0d0d;
+      color: white;
+      text-align: center;
+    }
+    header {
+      padding: 60px 20px;
+      background: url('your-image.jpg') center/cover;
+    }
+    h1 {
+      font-size: 3em;
+      margin: 0;
+    }
+    .section {
+      padding: 40px 20px;
+    }
+    .music iframe {
+      margin-top: 20px;
+    }
+    a {
+      color: #1db954;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Your Artist Name</h1>
+  <p>Your vibe / tagline here</p>
+</header>
+
+<div class="section">
+  <h2>About</h2>
+  <p>Write your artist bio here.</p>
+</div>
+
+<div class="section music">
+  <h2>Music</h2>
+  <!-- Spotify embed -->
+  <iframe src="https://open.spotify.com/embed/track/YOUR_TRACK_ID"
+          width="300" height="80" frameborder="0"></iframe>
+</div>
+
+<div class="section">
+  <h2>Follow</h2>
+  <a href="#">Instagram</a>
+  <a href="#">YouTube</a>
+  <a href="#">SoundCloud</a>
+</div>
+
+<div class="section">
+  <h2>Contact</h2>
+  <p>youremail@email.com</p>
+</div>
+
+</body>
+</html>
